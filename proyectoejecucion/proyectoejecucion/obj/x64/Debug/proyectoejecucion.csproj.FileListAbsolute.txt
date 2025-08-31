@@ -1,0 +1,15 @@
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\x64\Debug\proyectoejecucion.exe.config
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\x64\Debug\proyectoejecucion.exe
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\x64\Debug\proyectoejecucion.pdb
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\x64\Debug\CapaVista.dll
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\x64\Debug\CapaControlador.dll
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\x64\Debug\CapaModelo.dll
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\x64\Debug\CapaVista.pdb
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\x64\Debug\CapaControlador.pdb
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\x64\Debug\CapaModelo.pdb
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\obj\x64\Debug\proyectoejecucion.Properties.Resources.resources
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\obj\x64\Debug\proyectoejecucion.csproj.GenerateResource.cache
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\obj\x64\Debug\proyectoejecucion.csproj.CoreCompileInputs.cache
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\obj\x64\Debug\proyectoejecucion.csproj.CopyComplete
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\obj\x64\Debug\proyectoejecucion.exe
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\obj\x64\Debug\proyectoejecucion.pdb

@@ -1,0 +1,16 @@
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\Debug\proyectoejecucion.exe.config
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\Debug\proyectoejecucion.exe
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\Debug\proyectoejecucion.pdb
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\Debug\CapaVista.dll
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\Debug\CapaControlador.dll
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\Debug\CapaModelo.dll
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\Debug\CapaVista.pdb
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\Debug\CapaControlador.pdb
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\bin\Debug\CapaModelo.pdb
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\obj\Debug\proyectoejecucion.csproj.AssemblyReference.cache
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\obj\Debug\proyectoejecucion.Properties.Resources.resources
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\obj\Debug\proyectoejecucion.csproj.GenerateResource.cache
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\obj\Debug\proyectoejecucion.csproj.CoreCompileInputs.cache
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\obj\Debug\proyectoejecucion.csproj.CopyComplete
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\obj\Debug\proyectoejecucion.exe
+C:\Users\temporal\source\repos\proyectoejecucion\proyectoejecucion\obj\Debug\proyectoejecucion.pdb

@@ -1,0 +1,13 @@
+C:\Users\temporal\source\repos\Proyecto3\CapaVista\bin\Debug\CapaVista.dll
+C:\Users\temporal\source\repos\Proyecto3\CapaVista\bin\Debug\CapaVista.pdb
+C:\Users\temporal\source\repos\Proyecto3\CapaVista\obj\Debug\CapaVista.csproj.AssemblyReference.cache
+C:\Users\temporal\source\repos\Proyecto3\CapaVista\obj\Debug\CapaVista.csproj.CoreCompileInputs.cache
+C:\Users\temporal\source\repos\Proyecto3\CapaVista\obj\Debug\CapaVista.dll
+C:\Users\temporal\source\repos\Proyecto3\CapaVista\obj\Debug\CapaVista.pdb
+C:\Users\temporal\source\repos\Proyecto3\CapaVista\obj\Debug\CapaVista.Consulta.resources
+C:\Users\temporal\source\repos\Proyecto3\CapaVista\obj\Debug\CapaVista.csproj.GenerateResource.cache
+C:\Users\temporal\source\repos\Proyecto3\CapaVista\bin\Debug\CapaControlador.dll
+C:\Users\temporal\source\repos\Proyecto3\CapaVista\bin\Debug\CapaModelo.dll
+C:\Users\temporal\source\repos\Proyecto3\CapaVista\bin\Debug\CapaControlador.pdb
+C:\Users\temporal\source\repos\Proyecto3\CapaVista\bin\Debug\CapaModelo.pdb
+C:\Users\temporal\source\repos\Proyecto3\CapaVista\obj\Debug\CapaVista.csproj.CopyComplete
